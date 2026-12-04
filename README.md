@@ -1,6 +1,6 @@
 # 🏦 Sistema Bancário em Python
 
-Sistema bancário simples, executado no terminal, que permite **depositar**, **sacar** e consultar o **extrato** de uma conta. Projeto de estudo para praticar os fundamentos de Python: variáveis, entrada de dados, condicionais, laços de repetição e formatação de texto.
+Sistema bancário simples, executado no terminal, que permite **depositar**, **sacar** e consultar o **extrato** de uma conta. Projeto desenvolvido durante um curso de Python, para praticar os fundamentos da linguagem: variáveis, entrada de dados, condicionais, laços de repetição e formatação de texto.
 
 ## O que o sistema faz
 
@@ -65,3 +65,4 @@ Saldo: R$ 800.00
 ## Autora
 
 **Josielle Guedes** · [Portfólio](https://josielleguedes.github.io/portfolio-josielle/) · [LinkedIn](https://www.linkedin.com/in/josielle-guedes-9760b7131/)
+ielle/) · [LinkedIn](https://www.linkedin.com/in/josielle-guedes-9760b7131/)
